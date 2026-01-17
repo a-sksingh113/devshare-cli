@@ -1,0 +1,32 @@
+# Binaries
+devshare
+devshare.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Config
+.devshare
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Go
+vendor/
+
+# Test coverage
+coverage/
+*.out
